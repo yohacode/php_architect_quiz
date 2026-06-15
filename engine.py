@@ -4,6 +4,8 @@ from pathlib import Path
 import importlib.util
 import re
 
+from levels.helper.functions import ensure_progress, xp as safe_xp
+
 # Optional color support
 try:
     from colorama import Fore, Style, init as _init_colorama
@@ -74,15 +76,20 @@ def load_progress():
     path = Path(PROGRESS_FILE)
 
     if not path.exists():
-        return {"xp": 0, "level_unlocked": 1, "answers": []}
+        return ensure_progress({"xp": 0, "level_unlocked": 1, "answers": []})
 
     data = json.loads(path.read_text())
     if "answers" not in data:
         data["answers"] = []
+    data = ensure_progress(data)
+    data.setdefault("level_unlocked", 1)
+    data["xp"] = safe_xp(data["xp"])
     return data
 
 
 def save_progress(progress):
+    progress = ensure_progress(progress)
+    progress["xp"] = safe_xp(progress["xp"])
     Path(PROGRESS_FILE).write_text(json.dumps(progress, indent=2))
 
 
