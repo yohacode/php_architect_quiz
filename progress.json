@@ -1,0 +1,160 @@
+{
+  "xp": 840,
+  "level_unlocked": 10,
+  "answers": [
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "What is the primary purpose of an interface?",
+      "selected": 2,
+      "selected_text": "Define a contract",
+      "correct_answer": 2,
+      "correct_answer_text": "Define a contract",
+      "correct": true,
+      "xp": 10
+    },
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "Can an interface extend another interface?",
+      "selected": 2,
+      "selected_text": "Yes, using the extends keyword",
+      "correct_answer": 2,
+      "correct_answer_text": "Yes, using the extends keyword",
+      "correct": true,
+      "xp": 15
+    },
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "Which keyword does a class use to adopt an interface in PHP?",
+      "selected": 2,
+      "selected_text": "implements",
+      "correct_answer": 2,
+      "correct_answer_text": "implements",
+      "correct": true,
+      "xp": 10
+    },
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "Can interfaces contain properties in PHP?",
+      "selected": 2,
+      "selected_text": "No, only method signatures and constants",
+      "correct_answer": 2,
+      "correct_answer_text": "No, only method signatures and constants",
+      "correct": true,
+      "xp": 15
+    },
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "Are interfaces allowed to define constants in PHP?",
+      "selected": 2,
+      "selected_text": "Yes, interfaces may define constants",
+      "correct_answer": 2,
+      "correct_answer_text": "Yes, interfaces may define constants",
+      "correct": true,
+      "xp": 10
+    },
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "What is the primary purpose of an interface?",
+      "selected": 2,
+      "selected_text": "Define a contract",
+      "correct_answer": 2,
+      "correct_answer_text": "Define a contract",
+      "correct": true,
+      "xp": 10
+    },
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "Which keyword does a class use to adopt an interface in PHP?",
+      "selected": 2,
+      "selected_text": "implements",
+      "correct_answer": 2,
+      "correct_answer_text": "implements",
+      "correct": true,
+      "xp": 10
+    },
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "Can interfaces contain properties in PHP?",
+      "selected": 2,
+      "selected_text": "No, only method signatures and constants",
+      "correct_answer": 2,
+      "correct_answer_text": "No, only method signatures and constants",
+      "correct": true,
+      "xp": 15
+    },
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "Can an interface extend another interface?",
+      "selected": 2,
+      "selected_text": "Yes, using the extends keyword",
+      "correct_answer": 2,
+      "correct_answer_text": "Yes, using the extends keyword",
+      "correct": true,
+      "xp": 15
+    },
+    {
+      "level": 1,
+      "level_name": "Interfaces",
+      "question": "Are interfaces allowed to define constants in PHP?",
+      "selected": 2,
+      "selected_text": "Yes, interfaces may define constants",
+      "correct_answer": 2,
+      "correct_answer_text": "Yes, interfaces may define constants",
+      "correct": true,
+      "xp": 10
+    },
+    {
+      "level": 2,
+      "level_name": "Dependency Injection",
+      "question": "Which injection type is preferred?",
+      "selected": 2,
+      "selected_text": "Constructor",
+      "correct_answer": 2,
+      "correct_answer_text": "Constructor",
+      "correct": true,
+      "xp": 20
+    },
+    {
+      "level": 2,
+      "level_name": "Dependency Injection",
+      "question": "What is a common benefit of dependency injection?",
+      "selected": 2,
+      "selected_text": "Easier testing",
+      "correct_answer": 2,
+      "correct_answer_text": "Easier testing",
+      "correct": true,
+      "xp": 20
+    },
+    {
+      "level": 2,
+      "level_name": "Dependency Injection",
+      "question": "Which pattern describes providing dependencies from the outside rather than creating them internally?",
+      "selected": 3,
+      "selected_text": "Dependency Injection",
+      "correct_answer": 3,
+      "correct_answer_text": "Dependency Injection",
+      "correct": true,
+      "xp": 20
+    },
+    {
+      "level": 2,
+      "level_name": "Dependency Injection",
+      "question": "Why is constructor injection often preferred over property injection?",
+      "selected": 2,
+      "selected_text": "It ensures required dependencies are provided at construction",
+      "correct_answer": 2,
+      "correct_answer_text": "It ensures required dependencies are provided at construction",
+      "correct": true,
+      "xp": 25
+    }
+  ]
+}
