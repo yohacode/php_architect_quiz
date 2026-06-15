@@ -87,6 +87,8 @@ class QuizApp(tk.Tk):
         self.start_card_glow()
         self.bind("<F11>", lambda event: self.toggle_fullscreen())
         self.bind("<Escape>", lambda event: self.exit_fullscreen())
+        # Allow pressing Enter to submit the current answer
+        self.bind("<Return>", lambda event: self.on_submit_answer())
         self.show_main_menu(animated=False)
 
     def create_widgets(self):
@@ -207,12 +209,13 @@ class QuizApp(tk.Tk):
         self.icon_refs = [self.banner_icon, self.correct_icon, self.wrong_icon]
 
     def start_card_glow(self):
-        self.glow_phase += 0.12
-        offset = int((1 + math.sin(self.glow_phase)) * 12)
+        # slower, smoother glow
+        self.glow_phase += 0.06
+        offset = int((1 + math.sin(self.glow_phase)) * 8)
         shade = 27 + offset
         animated_color = f"#15{shade:02x}{shade:02x}"
         self.style.configure("AnimatedCard.TFrame", background=animated_color)
-        self.after(80, self.start_card_glow)
+        self.after(160, self.start_card_glow)
 
     def clear_content(self):
         for widget in self.content_card.winfo_children():
@@ -273,8 +276,9 @@ class QuizApp(tk.Tk):
         if x <= 0:
             self.content_card.place_configure(relx=0)
             return
-        self.content_card.place_configure(relx=max(0, x - 0.08))
-        self.after(12, self._animate_slide)
+        # smaller steps and slightly longer delay for a slower slide
+        self.content_card.place_configure(relx=max(0, x - 0.04))
+        self.after(18, self._animate_slide)
 
     def show_main_menu(self, animated=True):
         self.refresh_status()
@@ -419,6 +423,10 @@ class QuizApp(tk.Tk):
                 child.configure(bg=BUTTON)
         selected_button = self.choices_container.winfo_children()[value - 1]
         selected_button.configure(bg="#0ea5e9")
+        # Auto-submit shortly after selection to improve UX
+        if not self.current_question_answered:
+            # small delay gives user a chance to change selection
+            self.after(220, lambda: self.on_submit_answer())
 
     def on_submit_answer(self):
         if not self.current_question_answered:

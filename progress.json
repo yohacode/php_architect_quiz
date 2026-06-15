@@ -54,8 +54,52 @@
       "correct_answer_text": "Yes, interfaces may define constants",
       "correct": true,
       "xp": 10
+    },
+    {
+      "level": 2,
+      "level_name": "Dependency Injection",
+      "question": "Which injection type is preferred?",
+      "selected": 2,
+      "selected_text": "Constructor",
+      "correct_answer": 2,
+      "correct_answer_text": "Constructor",
+      "correct": true,
+      "xp": 20
+    },
+    {
+      "level": 2,
+      "level_name": "Dependency Injection",
+      "question": "What is a common benefit of dependency injection?",
+      "selected": 2,
+      "selected_text": "Easier testing",
+      "correct_answer": 2,
+      "correct_answer_text": "Easier testing",
+      "correct": true,
+      "xp": 20
+    },
+    {
+      "level": 2,
+      "level_name": "Dependency Injection",
+      "question": "Which pattern describes providing dependencies from the outside rather than creating them internally?",
+      "selected": 3,
+      "selected_text": "Dependency Injection",
+      "correct_answer": 3,
+      "correct_answer_text": "Dependency Injection",
+      "correct": true,
+      "xp": 20
+    },
+    {
+      "level": 2,
+      "level_name": "Dependency Injection",
+      "question": "Why is constructor injection often preferred over property injection?",
+      "selected": 2,
+      "selected_text": "It ensures required dependencies are provided at construction",
+      "correct_answer": 2,
+      "correct_answer_text": "It ensures required dependencies are provided at construction",
+      "correct": true,
+      "xp": 25
     }
   ],
-  "xp": 60.0,
-  "level_unlocked": 2
+  "xp": 145.0,
+  "level_unlocked": 3
 }
